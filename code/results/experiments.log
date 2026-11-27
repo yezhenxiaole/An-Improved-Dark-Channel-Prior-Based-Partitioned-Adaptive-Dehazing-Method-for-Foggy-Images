@@ -1,0 +1,247 @@
+========================================================================
+[2026-11-24 22:09:23] run_data_stats | I-HAZE | run=20261124-220923
+  param  dataset_root = data\I-HAZE\# I-HAZY NTIRE 2018
+  param  dataset_name = I-HAZE
+  param  output_dir = code\results
+  output run_dir = runs\20261124-220923_run_data_stats_I-HAZE
+[2026-11-24 22:09:48] run_data_stats | I-HAZE DONE
+  result dataset = I-HAZE
+  result num_pairs = 30
+  result width_range = 4086-4776
+  result height_range = 2833-3122
+  result brightness_mean = 0.5453
+  result brightness_std = 0.0854
+  result brightness_range = 0.369-0.661
+  result saturation_mean = 0.0953
+  result saturation_std = 0.0511
+  result sky_ratio_mean = 0.4701
+  result sky_ratio_std = 0.1542
+  result sky_ratio_range = 0.165-0.844
+
+========================================================================
+[2026-11-24 22:09:57] run_data_stats | O-HAZE | run=20261124-220957
+  param  dataset_root = data\O-HAZE\# O-HAZY NTIRE 2018
+  param  dataset_name = O-HAZE
+  param  output_dir = code\results
+  output run_dir = runs\20261124-220957_run_data_stats_O-HAZE
+[2026-11-24 22:10:29] run_data_stats | O-HAZE DONE
+  result dataset = O-HAZE
+  result num_pairs = 45
+  result width_range = 1286-5456
+  result height_range = 947-3632
+  result brightness_mean = 0.5735
+  result brightness_std = 0.079
+  result brightness_range = 0.390-0.697
+  result saturation_mean = 0.1862
+  result saturation_std = 0.071
+  result sky_ratio_mean = 0.4859
+  result sky_ratio_std = 0.1654
+  result sky_ratio_range = 0.130-0.889
+
+========================================================================
+[2026-11-24 22:10:30] run_data_stats | Dense-Haze | run=20261124-221030
+  param  dataset_root = data\Dense-Haze
+  param  dataset_name = Dense-Haze
+  param  output_dir = code\results
+  output run_dir = runs\20261124-221030_run_data_stats_Dense-Haze
+[2026-11-24 22:10:37] run_data_stats | Dense-Haze DONE
+  result dataset = Dense-Haze
+  result num_pairs = 55
+  result width_range = 1600-1600
+  result height_range = 1200-1200
+  result brightness_mean = 0.6937
+  result brightness_std = 0.1064
+  result brightness_range = 0.372-0.885
+  result saturation_mean = 0.1222
+  result saturation_std = 0.0837
+  result sky_ratio_mean = 0.502
+  result sky_ratio_std = 0.1344
+  result sky_ratio_range = 0.177-0.817
+
+========================================================================
+[2026-11-24 22:10:50] run_ablation | O-HAZE | run=20261124-221050
+  param  dataset_root = data\O-HAZE\# O-HAZY NTIRE 2018
+  param  dataset_name = O-HAZE
+  param  output_dir = code\results
+  param  max_images = None
+  param  mode = methods
+  param  t0_list = 0.1,0.2,0.3,0.4,0.5,0.6,0.7
+  param  workers = 4
+  param  max_side = 1600
+  output run_dir = runs\20261124-221050_run_ablation_O-HAZE
+========================================================================
+[2026-11-24 22:10:50] run_ablation | I-HAZE | run=20261124-221050
+  param  dataset_root = data\I-HAZE\# I-HAZY NTIRE 2018
+  param  dataset_name = I-HAZE
+  param  output_dir = code\results
+  param  max_images = None
+  param  mode = methods
+  param  t0_list = 0.1,0.2,0.3,0.4,0.5,0.6,0.7
+  param  workers = 4
+  param  max_side = 1600
+  output run_dir = runs\20261124-221050_run_ablation_I-HAZE
+[2026-11-24 22:12:10] run_ablation | I-HAZE DONE
+  result 原始DCP = 12.4658/0.5915
+  result 事后亮度调整版 = 15.1755/0.6706
+  result 消融-识别不补偿(t0s=t0g=0.1) = 12.4713/0.5919
+  result 本发明-完整(t0s=0.5) = 14.6401/0.667
+
+[2026-11-24 22:12:48] run_ablation | O-HAZE DONE
+  result 原始DCP = 16.0096/0.6184
+  result 事后亮度调整版 = 16.2671/0.6219
+  result 消融-识别不补偿(t0s=t0g=0.1) = 16.011/0.6186
+  result 本发明-完整(t0s=0.5) = 16.2514/0.6368
+
+========================================================================
+[2026-11-24 22:16:15] run_experiment | Dense-Haze | run=20261124-221615
+  param  dataset_root = data\Dense-Haze
+  param  dataset_name = Dense-Haze
+  param  output_dir = code\results
+  param  max_images = None
+  param  save_visuals = False
+  param  t0_sky = 0.5
+  param  t0_ground = 0.1
+  param  workers = 4
+  param  max_side = 1600
+  output run_dir = runs\20261124-221615_run_experiment_Dense-Haze
+========================================================================
+[2026-11-24 22:16:15] run_ablation | Dense-Haze | run=20261124-221615
+  param  dataset_root = data\Dense-Haze
+  param  dataset_name = Dense-Haze
+  param  output_dir = code\results
+  param  max_images = None
+  param  mode = sensitivity
+  param  t0_list = 0.1,0.2,0.3,0.4,0.5,0.6,0.7
+  param  workers = 4
+  param  max_side = 1600
+  output run_dir = runs\20261124-221615_run_ablation_Dense-Haze
+========================================================================
+[2026-11-24 22:16:15] run_experiment | O-HAZE | run=20261124-221615
+  param  dataset_root = data\O-HAZE\# O-HAZY NTIRE 2018
+  param  dataset_name = O-HAZE
+  param  output_dir = code\results
+  param  max_images = None
+  param  save_visuals = False
+  param  t0_sky = 0.5
+  param  t0_ground = 0.1
+  param  workers = 4
+  param  max_side = 1600
+  output run_dir = runs\20261124-221615_run_experiment_O-HAZE
+========================================================================
+[2026-11-24 22:16:15] run_ablation | Dense-Haze | run=20261124-221615
+  param  dataset_root = data\Dense-Haze
+  param  dataset_name = Dense-Haze
+  param  output_dir = code\results
+  param  max_images = None
+  param  mode = methods
+  param  t0_list = 0.1,0.2,0.3,0.4,0.5,0.6,0.7
+  param  workers = 4
+  param  max_side = 1600
+  output run_dir = runs\20261124-221615_run_ablation_Dense-Haze
+========================================================================
+[2026-11-24 22:16:15] run_ablation | O-HAZE | run=20261124-221615
+  param  dataset_root = data\O-HAZE\# O-HAZY NTIRE 2018
+  param  dataset_name = O-HAZE
+  param  output_dir = code\results
+  param  max_images = None
+  param  mode = sensitivity
+  param  t0_list = 0.1,0.2,0.3,0.4,0.5,0.6,0.7
+  param  workers = 4
+  param  max_side = 1600
+  output run_dir = runs\20261124-221615_run_ablation_O-HAZE
+========================================================================
+[2026-11-24 22:16:15] run_experiment | I-HAZE | run=20261124-221615
+  param  dataset_root = data\I-HAZE\# I-HAZY NTIRE 2018
+  param  dataset_name = I-HAZE
+  param  output_dir = code\results
+  param  max_images = None
+  param  save_visuals = False
+  param  t0_sky = 0.5
+  param  t0_ground = 0.1
+  param  workers = 3
+  param  max_side = 1600
+  output run_dir = runs\20261124-221615_run_experiment_I-HAZE
+[2026-11-24 22:25:26] run_ablation | Dense-Haze DONE
+  result 原始DCP = 12.2082/0.3974
+  result 事后亮度调整版 = 12.1434/0.409
+  result 消融-识别不补偿(t0s=t0g=0.1) = 12.2082/0.3977
+  result 本发明-完整(t0s=0.5) = 11.9272/0.4239
+
+[2026-11-24 22:27:00] run_ablation | O-HAZE DONE
+  result t0s=0.1 = 16.011/0.6186
+  result t0s=0.2 = 16.0432/0.622
+  result t0s=0.3 = 16.0936/0.6265
+  result t0s=0.4 = 16.1545/0.631
+  result t0s=0.5 = 16.2514/0.6368
+  result t0s=0.6 = 16.2835/0.6393
+  result t0s=0.7 = 16.1478/0.6369
+
+[2026-11-24 22:27:16] run_ablation | Dense-Haze DONE
+  result t0s=0.1 = 12.2082/0.3977
+  result t0s=0.2 = 12.152/0.4035
+  result t0s=0.3 = 12.0726/0.4111
+  result t0s=0.4 = 12.0022/0.4183
+  result t0s=0.5 = 11.9272/0.4239
+  result t0s=0.6 = 11.7973/0.4263
+  result t0s=0.7 = 11.6395/0.4267
+
+========================================================================
+[2026-11-24 22:29:06] run_experiment | O-HAZE | run=20261124-222906
+  param  dataset_root = data\O-HAZE\# O-HAZY NTIRE 2018
+  param  dataset_name = O-HAZE
+  param  output_dir = code\results
+  param  max_images = None
+  param  save_visuals = False
+  param  t0_sky = 0.5
+  param  t0_ground = 0.1
+  param  workers = 4
+  param  max_side = 1600
+  output run_dir = runs\20261124-222906_run_experiment_O-HAZE
+========================================================================
+[2026-11-24 22:29:06] run_experiment | Dense-Haze | run=20261124-222906
+  param  dataset_root = data\Dense-Haze
+  param  dataset_name = Dense-Haze
+  param  output_dir = code\results
+  param  max_images = None
+  param  save_visuals = False
+  param  t0_sky = 0.5
+  param  t0_ground = 0.1
+  param  workers = 4
+  param  max_side = 1600
+  output run_dir = runs\20261124-222906_run_experiment_Dense-Haze
+========================================================================
+[2026-11-24 22:29:06] run_experiment | I-HAZE | run=20261124-222906
+  param  dataset_root = data\I-HAZE\# I-HAZY NTIRE 2018
+  param  dataset_name = I-HAZE
+  param  output_dir = code\results
+  param  max_images = None
+  param  save_visuals = False
+  param  t0_sky = 0.5
+  param  t0_ground = 0.1
+  param  workers = 3
+  param  max_side = 1600
+  output run_dir = runs\20261124-222906_run_experiment_I-HAZE
+[2026-11-24 22:30:14] run_experiment | I-HAZE DONE
+  result num_pairs = 30
+  result psnr_dcp = 12.4658
+  result ssim_dcp = 0.5915
+  result psnr_improved = 14.6401
+  result ssim_improved = 0.667
+  result sky_ratio = 0.5008
+
+[2026-11-24 22:30:35] run_experiment | O-HAZE DONE
+  result num_pairs = 45
+  result psnr_dcp = 16.0096
+  result ssim_dcp = 0.6184
+  result psnr_improved = 16.2514
+  result ssim_improved = 0.6368
+  result sky_ratio = 0.4903
+
+[2026-11-24 22:30:39] run_experiment | Dense-Haze DONE
+  result num_pairs = 55
+  result psnr_dcp = 12.2082
+  result ssim_dcp = 0.3974
+  result psnr_improved = 11.9272
+  result ssim_improved = 0.4239
+  result sky_ratio = 0.502
+

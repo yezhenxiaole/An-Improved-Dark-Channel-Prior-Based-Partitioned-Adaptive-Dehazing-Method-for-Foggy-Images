@@ -1,0 +1,2 @@
+﻿dataset,num_pairs,width_range,height_range,brightness_mean,brightness_std,brightness_range,saturation_mean,saturation_std,sky_ratio_mean,sky_ratio_std,sky_ratio_range
+I-HAZE,30,4086-4776,2833-3122,0.5453,0.0854,0.369-0.661,0.0953,0.0511,0.4701,0.1542,0.165-0.844

@@ -1,0 +1,8 @@
+{
+  "num_pairs": 55,
+  "psnr_dcp": 12.2082,
+  "ssim_dcp": 0.3974,
+  "psnr_improved": 11.9272,
+  "ssim_improved": 0.4239,
+  "sky_ratio": 0.502
+}

@@ -1,0 +1,6 @@
+opencv-python==4.10.0.84
+numpy==2.5.2
+scikit-image==0.26.0
+matplotlib==3.10.6
+Pillow==11.3.0
+python-docx==1.2.0
